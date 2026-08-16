@@ -14,6 +14,7 @@ Good to know websites
 | JenniAI | AI - Text | www.jenni.ai | Jasper is the AI Content Platform that helps you and your team break through creative blocks to create amazing, original content 10X faster. |
 | TLDRThis | AI - Text | www.tldrthis.com |  TLDR This helps you summarize any piece of text into concise, easy to digest content |
 | PictoryAI | AI - Video | www.pictory.ai | Automatically create short, highly-sharable branded videos from your long form content |
+| videos.social | AI - Video | videos.social | Turns blogs, PDFs, and prompts into editable faceless videos. Start free — 1 render included. |
 | Lumen5 | AI - Video | www.lumen5.com | Our online video creator makes it easy for anyone on your team to create engaging video content in minutes |
 | AxiomAI | Bot | www.axiom.ai |  Save time - use browser bots to automate website actions and repetitive tasks on any website or web app |
 | OpenAI | Bot | www.chat.openai.com |  Advanced ChatBot  |
