@@ -62,3 +62,5 @@ Good to know websites
 | You | Webtools | www.you.com | The AI Search Engine You Control |
 | ClickUp | Work | www.clickup.com | One app to replace them all - Whitebaords, Taskmanagement, Chat, Docs, Goals, ... |
 | Zapier | Work | www.zapier.com | OZapier empowers you to automate your work across 5,000+ apps—so you can move forward, faster |
+
+| EraseClip | AI - Content | eraseclip.com | Remove unwanted objects, hardcoded subtitles, and date stamps from your own videos and photos—free in-browser AI with no watermark |
